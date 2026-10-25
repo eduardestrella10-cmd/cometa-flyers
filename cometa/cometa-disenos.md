@@ -25,3 +25,14 @@ Semana 3 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuev
 7 Dom "Planea. / Ejecuta." bento editorial (Edu Star personal). Gancho: motivacion.
 Resultados: (pendiente de metricas). Regla: semana 4 no repetir; probar efecto nuevo (ej. video/reel guion, tipografia que envuelve al recorte, collage de recortes, mascota de Lexa).
 Generador: cometa/generador/build3.py (reutiliza build.py).
+
+Semana 4 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuevos: titular gigante detras del recorte (texto envuelve a la persona), tira de negativos con marcos, chat que se repite (pregunta/respuesta), cintas cruzadas que pasan por delante y por detras del recorte, calendario de 7 casillas, polaroid con cinta, sol retro con franjas.
+1 Lun "LA LEY en tu chat de Telegram" LA outline + LEY naranja detras de Edu. Gancho: afirmacion. (Hipotesis A)
+2 Mar "Asi responde Lexa" tira de negativos 3 cuadros Pregunta/Busca/Cita. Gancho: proceso. (Hipotesis B)
+3 Mie story "Las mismas preguntas. Cada dia." (Star Studio, bots) burbujas precio/horario/donde con Respondido. Gancho: dolor repetido.
+4 Jue "Atiende. Vende. Descansa." (Star Studio) dos cintas cruzadas con Edu en medio. Gancho: beneficio.
+5 Vie "7 DIAS GRATIS" calendario de 7 casillas + 5 cupos fundadores. Gancho: escasez real confirmada.
+6 Sab story "Detras de Lexa hay una persona" polaroid inclinado con cinta (retrato2). Gancho: humano.
+7 Dom "El lunes se decide hoy." sol retro con franjas (Edu Star personal). Gancho: motivacion.
+Resultados: (pendiente de metricas). Regla: semana 5 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa/recorte de Ecuador, doble exposicion, tipografia en perspectiva).
+Generador: cometa/generador/build4.py (reutiliza build.py).
