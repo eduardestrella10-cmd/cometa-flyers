@@ -36,3 +36,14 @@ Semana 4 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuev
 7 Dom "El lunes se decide hoy." sol retro con franjas (Edu Star personal). Gancho: motivacion.
 Resultados: (pendiente de metricas). Regla: semana 5 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa/recorte de Ecuador, doble exposicion, tipografia en perspectiva).
 Generador: cometa/generador/build4.py (reutiliza build.py).
+
+Semana 5 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuevos: tipografia en perspectiva (plano inclinado 3D), doble exposicion (texto de leyes dentro de la silueta de Edu), anillo gigante como "0" con Edu dentro, split diagonal noche/dia con luna y sol, sello circular con texto en anillo (textPath), duotono a pantalla completa con cita, escalera de 7 escalones L-D.
+1 Lun "Cada respuesta cita su ARTICULO" ARTICULO en perspectiva + Edu pequeno. Gancho: afirmacion/confianza. (Hipotesis A)
+2 Mar "Tu criterio. + 8 leyes." doble exposicion, leyes dentro de la silueta. Gancho: autoridad. (Hipotesis B)
+3 Mie story "0 mensajes sin responder" (Star Studio, bots) anillo = cero con Edu. Gancho: beneficio.
+4 Jue "Tu descansas. Tu bot atiende." (Star Studio) split noche/dia diagonal. Gancho: contraste.
+5 Vie "Pruebala gratis" sello circular 7 dias gratis / 5 cupos fundadores. Gancho: escasez (pendiente confirmar vigencia).
+6 Sab story "Empieza antes de sentirte listo" duotono edu-hero (Edu Star personal). Gancho: motivacion.
+7 Dom "Un escalon por dia" escalera L-D con Edu en la cima (Edu Star personal). Gancho: habito.
+Resultados: (pendiente de metricas). Regla: semana 6 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa de Ecuador, collage de recortes, video de pantalla).
+Generador: cometa/generador/build5.py (reutiliza build.py).

@@ -24,3 +24,10 @@
 - Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (7 dias, 5 cupos, cita su articulo). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia).
 - Foto nueva: no hay fotos nuevas en assets; se uso edu-cut y por primera vez retrato2 (polaroid, sab).
 - Pendiente de Edu: metricas; testimonios reales de abogados fundadores; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme" sin palabra clave); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion; si los 5 cupos / 7 dias siguen vigentes esta semana.
+
+## Semana 5 (2-8 nov 2026) - Lexa quinta ola + bots WhatsApp + marca personal
+- Revision semana 4: sin metricas disponibles en esta corrida (no hay acceso a Meta Business Suite desde la rutina). PENDIENTE: Edu pasa alcance y mensajes con palabra LEXA de las semanas 1 a 4 (afirmacion vs pregunta; numero vs emocional; foto completa vs recorte; tipografia detras vs proceso). No se inventan cifras.
+- Hipotesis semana 5: TIPOGRAFIA EN PERSPECTIVA con Edu pequeno (lun "Cada respuesta cita su ARTICULO") vs RETRATO GRANDE en doble exposicion con las 8 leyes dentro de la silueta (mar "Tu criterio + 8 leyes"). Mismo producto (Lexa), mismo CTA (LEXA). Comparar mensajes con palabra LEXA lun vs mar.
+- Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (8 leyes, 7 dias, 5 cupos, cita su articulo, sin inventar). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia).
+- Foto nueva: no hay fotos nuevas en assets; se uso edu-cut y por primera vez edu-hero en duotono (sab).
+- Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme" sin palabra clave); si los 5 cupos / 7 dias siguen vigentes esta semana (vie los menciona); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion.
