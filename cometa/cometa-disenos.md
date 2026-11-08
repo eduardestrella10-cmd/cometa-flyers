@@ -47,3 +47,14 @@ Semana 5 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuev
 7 Dom "Un escalon por dia" escalera L-D con Edu en la cima (Edu Star personal). Gancho: habito.
 Resultados: (pendiente de metricas). Regla: semana 6 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa de Ecuador, collage de recortes, video de pantalla).
 Generador: cometa/generador/build5.py (reutiliza build.py).
+
+Semana 6 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuevos: palabra tachada con trazo de pincel luminoso, foto real dentro de letras gigantes (background-clip), letrero de neon "ABIERTO", credencial colgante con cinta, cupon recortable con tijera y borde punteado, glitch RGB duotono, brujula SVG.
+1 Lun "BUSCAR / PREGUNTAR" palabra tachada + Edu recorte. Gancho: contraste. (Hipotesis A)
+2 Mar "LE/XA" foto de oficina dentro de las letras. Gancho: marca. (Hipotesis B)
+3 Mie story "ABIERTO - atiende de noche tambien" (Star Studio, bots) letrero neon. Gancho: beneficio.
+4 Jue "Edu Estrella, creador de bots" credencial colgante (Star Studio). Gancho: humano.
+5 Vie "7 DIAS GRATIS" cupon con tijera, 5 cupos. Gancho: escasez (pendiente confirmar vigencia).
+6 Sab story "Hazlo hoy." glitch RGB sobre edu-hero (Edu Star personal). Gancho: motivacion.
+7 Dom "Elige tu rumbo." brujula con Edu (Edu Star personal). Gancho: planeacion.
+Resultados: (pendiente de metricas). Regla: semana 7 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa de Ecuador, collage de recortes, video de pantalla).
+Generador: cometa/generador/build6.py (reutiliza build.py).

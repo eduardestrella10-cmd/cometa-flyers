@@ -31,3 +31,10 @@
 - Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (8 leyes, 7 dias, 5 cupos, cita su articulo, sin inventar). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia).
 - Foto nueva: no hay fotos nuevas en assets; se uso edu-cut y por primera vez edu-hero en duotono (sab).
 - Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme" sin palabra clave); si los 5 cupos / 7 dias siguen vigentes esta semana (vie los menciona); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion.
+
+## Semana 6 (9-15 nov 2026) - Lexa sexta ola + bots WhatsApp + marca personal
+- Revision semana 5: sin metricas disponibles en esta corrida (no hay acceso a Meta Business Suite desde la rutina). PENDIENTE: Edu pasa alcance y mensajes con palabra LEXA de las semanas 1 a 5 (afirmacion vs pregunta; numero vs emocional; foto completa vs recorte; tipografia detras vs proceso; perspectiva vs doble exposicion). No se inventan cifras.
+- Hipotesis semana 6: PALABRA TACHADA (lun "BUSCAR" tachado -> "PREGUNTAR", contraste antes/despues) vs FOTO DENTRO DE LETRAS gigantes (mar "LE/XA" con la foto de oficina dentro). Mismo producto (Lexa), mismo CTA (LEXA). Comparar mensajes con palabra LEXA lun vs mar.
+- Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (7 dias, 5 cupos, cita el articulo). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia).
+- Foto nueva: no hay fotos nuevas en assets; se uso edu-cut, hero2 (dentro de letras) y edu-hero (glitch).
+- Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie usa "Escribeme" sin palabra clave); si los 5 cupos / 7 dias siguen vigentes (vie los menciona); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion; rotacion Hotmart (REGALO/guias) sin datos de producto esta semana.
