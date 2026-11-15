@@ -58,3 +58,14 @@ Semana 6 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuev
 7 Dom "Elige tu rumbo." brujula con Edu (Edu Star personal). Gancho: planeacion.
 Resultados: (pendiente de metricas). Regla: semana 7 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa de Ecuador, collage de recortes, video de pantalla).
 Generador: cometa/generador/build6.py (reutiliza build.py).
+
+Semana 7 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuevos: campo de texto gigante con cursor y boton enviar (pieza sin foto), trama halftone naranja detras del recorte, doble check gigante estilo mensajeria, interruptor ON gigante, medidor en arco con 5 puntos numerados, collage de 3 fotos con cinta adhesiva, notas adhesivas inclinadas.
+1 Lun "Escribe." campo de texto con cursor, SIN foto. Gancho: accion. (Hipotesis A)
+2 Mar "Tu decides. Lexa busca." Edu grande + halftone. Gancho: autoridad/rol. (Hipotesis B)
+3 Mie story "Visto. Respondido." (Star Studio, bots) doble check gigante. Gancho: beneficio.
+4 Jue "Atencion al cliente ON" interruptor (Star Studio). Gancho: beneficio.
+5 Vie "7 dias gratis" medidor de 5 cupos. Gancho: escasez (pendiente confirmar vigencia).
+6 Sab story "Constancia." collage de 3 fotos con cinta (Edu Star personal). Gancho: habito.
+7 Dom "3 metas. Esta semana." notas adhesivas (Edu Star personal). Gancho: planeacion.
+Resultados: (pendiente de metricas). Regla: semana 8 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa de Ecuador, video de pantalla, cinta de texto en bucle).
+Generador: cometa/generador/build7.py (reutiliza build.py).
