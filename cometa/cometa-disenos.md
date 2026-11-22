@@ -69,3 +69,14 @@ Semana 7 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuev
 7 Dom "3 metas. Esta semana." notas adhesivas (Edu Star personal). Gancho: planeacion.
 Resultados: (pendiente de metricas). Regla: semana 8 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa de Ecuador, video de pantalla, cinta de texto en bucle).
 Generador: cometa/generador/build7.py (reutiliza build.py).
+
+Semana 8 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuevos: lupa que revela la palabra ARTICULO sobre documento borroso, Edu como sticker die-cut con borde crema y etiqueta inclinada, pantalla de bloqueo con notificaciones de WhatsApp, noticiero con barra "ULTIMA HORA" y cinta de texto en bucle, bateria de 5 celdas (cupos), foco de escenario con polvo de luz, barra de carga.
+1 Lun "¿Donde dice eso?" lupa sobre documento borroso. Gancho: pregunta. (Hipotesis A)
+2 Mar "Cita. No inventes." Edu sticker die-cut. Gancho: orden/afirmacion. (Hipotesis B)
+3 Mie story "Tu bot responde." (Star Studio, bots) pantalla de bloqueo con notificaciones. Gancho: beneficio.
+4 Jue "Tu negocio ya responde solo." (Star Studio) noticiero ULTIMA HORA + cinta. Gancho: novedad.
+5 Vie "7 dias gratis" bateria de 5 cupos. Gancho: escasez (pendiente confirmar vigencia).
+6 Sab story "Hazte ver." foco de escenario (Edu Star personal). Gancho: motivacion.
+7 Dom "Tu lunes cargando..." barra de carga (Edu Star personal). Gancho: planeacion.
+Resultados: (pendiente de metricas). Regla: semana 9 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa de Ecuador, video de pantalla, stickers de chat).
+Generador: cometa/generador/build8.py (reutiliza build.py).

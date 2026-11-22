@@ -45,3 +45,10 @@
 - Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (7 dias, 5 cupos, cita el articulo). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia).
 - Foto nueva: no hay fotos nuevas en assets; se uso edu-cut, y en el collage del sabado edu-hero, retrato2 y hero2.
 - Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme"); si los 5 cupos / 7 dias siguen vigentes (vie los menciona); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion; rotacion Hotmart (REGALO/guias) sin datos de producto esta semana.
+
+## Semana 8 (23-29 nov 2026) - Lexa octava ola + bots WhatsApp + marca personal
+- Revision semana 7: sin metricas disponibles en esta corrida (no hay acceso a Meta Business Suite desde la rutina). PENDIENTE: Edu pasa alcance y mensajes con palabra LEXA de las semanas 1 a 7 (incluye sin foto/interfaz vs Edu grande con halftone). No se inventan cifras.
+- Hipotesis semana 8: gancho en PREGUNTA con objeto protagonista (lun "¿Donde dice eso?" lupa sobre documento) vs gancho en ORDEN/afirmacion con Edu como sticker die-cut (mar "Cita. No inventes."). Mismo producto (Lexa), mismo CTA (LEXA). Comparar mensajes con palabra LEXA lun vs mar.
+- Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (7 dias, 5 cupos, cita el articulo). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia).
+- Foto nueva: no hay fotos nuevas en assets; se uso solo edu-cut (sticker, pantalla de bloqueo, noticiero, foco, barra de carga).
+- Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme"); si los 5 cupos / 7 dias siguen vigentes (vie los menciona); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion; rotacion Hotmart (REGALO/guias) sin datos de producto esta semana.
