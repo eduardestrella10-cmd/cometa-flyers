@@ -80,3 +80,14 @@ Semana 8 (Lexa + bots + marca personal): 7 piezas con DISENO NUEVO. Efectos nuev
 7 Dom "Tu lunes cargando..." barra de carga (Edu Star personal). Gancho: planeacion.
 Resultados: (pendiente de metricas). Regla: semana 9 no repetir; probar efecto nuevo (ej. reel/guion, mascota de Lexa, mapa de Ecuador, video de pantalla, stickers de chat).
 Generador: cometa/generador/build8.py (reutiliza build.py).
+
+Semana 9 (Lexa + bots + marca personal, cierre de ano): 7 piezas con DISENO NUEVO. Efectos nuevos: tecla de teclado 3D gigante (el CTA es el diseno), sello de goma con textura de tinta (filtro SVG), menu de botones de bot con toque, guirnalda de luces con bokeh, candado abierto 3D dorado, calendario de diciembre con dias tachados, sobre con sello de cera.
+1 Lun "Una palabra. Nada mas." tecla LEXA 3D. Gancho: simplicidad/accion. (Hipotesis A: CTA protagonista)
+2 Mar "Respuesta sellada." sello CON ARTICULO sobre documento. Gancho: confianza. (Hipotesis B: CTA discreto)
+3 Mie story "Elige una opcion." (Star Studio, bots) menu Precios/Horarios/Ubicacion. Gancho: demostracion.
+4 Jue "Diciembre no cierra. Tu bot atiende." (Star Studio) luces navidenas. Gancho: temporada/beneficio.
+5 Vie "7 dias gratis" candado abierto + 5 cupos. Gancho: escasez (pendiente confirmar vigencia).
+6 Sab story "Quedan 12 dias." calendario tachado (Edu Star personal). Gancho: urgencia de calendario.
+7 Dom "Querido 2027:" sobre con sello de cera (Edu Star personal). Gancho: planeacion.
+Resultados: (pendiente de metricas). Regla: semana 10 no repetir; probar efecto nuevo (ej. reel/guion, mapa de Ecuador, video de pantalla, mascota de Lexa, recibo/ticket largo, cuenta regresiva).
+Generador: cometa/generador/build9.py (reutiliza build.py).

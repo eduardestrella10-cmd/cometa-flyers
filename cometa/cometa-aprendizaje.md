@@ -52,3 +52,11 @@
 - Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (7 dias, 5 cupos, cita el articulo). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia).
 - Foto nueva: no hay fotos nuevas en assets; se uso solo edu-cut (sticker, pantalla de bloqueo, noticiero, foco, barra de carga).
 - Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme"); si los 5 cupos / 7 dias siguen vigentes (vie los menciona); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion; rotacion Hotmart (REGALO/guias) sin datos de producto esta semana.
+
+## Semana 9 (14-20 dic 2026) - Lexa novena ola + bots WhatsApp + marca personal (cierre de ano)
+- Nota: el repo no tiene lotes de las semanas del 30 nov y 7 dic (ultimo commit: semana 8). Esas semanas no se crearon/guardaron; esta corrida retoma con la numeracion 9.
+- Revision semana 8: sin metricas disponibles en esta corrida (no hay acceso a Meta Business Suite desde la rutina). PENDIENTE: Edu pasa alcance y mensajes con palabra LEXA de las semanas 1 a 8 (incluye pregunta con lupa vs orden con sticker). No se inventan cifras.
+- Hipotesis semana 9: CTA PROTAGONISTA (lun, tecla gigante "LEXA" como boton) vs CTA DISCRETO (mar, sello "CON ARTICULO" y linea pequena de contacto). Mismo producto (Lexa), mismo CTA (LEXA). Comparar mensajes con palabra LEXA lun vs mar.
+- Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (7 dias, 5 cupos, cita el articulo). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia). Tema de temporada: diciembre/cierre de ano (dato de calendario, "quedan 12 dias" cuenta del 20 al 31 dic).
+- Foto nueva: no hay fotos nuevas en assets; se uso solo edu-cut.
+- Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme"); si los 5 cupos / 7 dias siguen vigentes (vie los menciona); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion; rotacion Hotmart (REGALO/guias) sin datos de producto esta semana.
