@@ -60,3 +60,10 @@
 - Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (7 dias, 5 cupos, cita el articulo). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia). Tema de temporada: diciembre/cierre de ano (dato de calendario, "quedan 12 dias" cuenta del 20 al 31 dic).
 - Foto nueva: no hay fotos nuevas en assets; se uso solo edu-cut.
 - Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme"); si los 5 cupos / 7 dias siguen vigentes (vie los menciona); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion; rotacion Hotmart (REGALO/guias) sin datos de producto esta semana.
+
+## Semana 10 (21-27 dic 2026) - Lexa decima ola + bots WhatsApp + marca personal (Navidad)
+- Revision semana 9: sin metricas disponibles en esta corrida (no hay acceso a Meta Business Suite desde la rutina). PENDIENTE: Edu pasa alcance y mensajes con palabra LEXA de las semanas 1 a 9 (incluye CTA protagonista vs CTA discreto). No se inventan cifras.
+- Hipotesis semana 10: OBJETO FISICO protagonista (lun, recibo "Sin inventar" con 0 articulos inventados / 0 consultas guardadas) vs NUMERO GIGANTE con eco tipografico (mar, "3 dias para Navidad"). Mismo producto (Lexa), mismo CTA (LEXA). Comparar mensajes con palabra LEXA lun vs mar.
+- Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (7 dias, 5 cupos, cita el articulo, no guarda consultas). Sin testimonios ni cifras nuevas. Dos textos por pieza (Edu Star personal / Star Studio agencia). Tema de temporada: Navidad (datos de calendario: 24 Nochebuena, 25 Navidad).
+- Foto nueva: no hay fotos nuevas en assets; se uso solo edu-cut. Las piezas ya no repiten ningun efecto previo.
+- Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme"); si los 5 cupos / 7 dias siguen vigentes (sab los menciona); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion; rotacion Hotmart (REGALO/guias) sin datos de producto esta semana.
