@@ -102,3 +102,14 @@ Semana 10 (Lexa + bots + marca personal, Navidad): 7 piezas con DISENO NUEVO. Ef
 7 Dom "3 preguntas para cerrar 2026." cuaderno con espiral (Edu Star personal). Gancho: reflexion/planeacion.
 Resultados: (pendiente de metricas). Regla: semana 11 no repetir; probar efecto nuevo (ej. reel/guion, mapa de Ecuador, video de pantalla, mascota de Lexa, fuegos artificiales de fin de ano, cuenta regresiva a 2027).
 Generador: cometa/generador/build10.py (reutiliza build.py).
+
+Semana 11 (Lexa + bots + marca personal, fin de ano / 2027): 7 piezas con DISENO NUEVO. Efectos nuevos: resaltador (marker) sobre linea de hoja de propositos, tablero de evidencias con chinchetas e hilo naranja, indicador de "escribiendo..." gigante (3 puntos en burbuja), hoja de calendario con encabezado y esquina doblada, fuegos artificiales SVG con brillo y numero 2027 con degradado, rejilla de 12 meses con ENE iluminado, perilla de volumen con arco de marcas.
+1 Lun "Proposito 2027." hoja con resaltador sobre "Citar el articulo". Gancho: promesa de ano. (Hipotesis A)
+2 Mar "Conecta el caso." tablero con 3 tarjetas e hilo (Pregunta/Articulo/Respuesta). Gancho: proceso. (Hipotesis B)
+3 Mie story "Tu bot escribe. Tu descansas." (Star Studio, bots) burbuja "escribiendo...". Gancho: beneficio.
+4 Jue "Ultimo dia del ano." (Star Studio, bots) hoja de calendario 31 DIC. Gancho: calendario/temporada.
+5 Vie "Feliz ano nuevo." fuegos artificiales + 2027 (Edu Star personal). Gancho: gratitud/temporada.
+6 Sab story "Enero es solo el primero." rejilla de 12 meses (Edu Star personal). Gancho: constancia.
+7 Dom "Sube el volumen a tu 2027." perilla (Edu Star personal). Gancho: motivacion/planeacion.
+Resultados: (pendiente de metricas). Regla: semana 12 no repetir; probar efecto nuevo (ej. reel/guion, mapa de Ecuador, video de pantalla, mascota de Lexa, fichas/cartas, regla/metro, sobre abierto con carta).
+Generador: cometa/generador/build11.py (reutiliza build.py).
