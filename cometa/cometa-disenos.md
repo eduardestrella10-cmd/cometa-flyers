@@ -113,3 +113,8 @@ Semana 11 (Lexa + bots + marca personal, fin de ano / 2027): 7 piezas con DISENO
 7 Dom "Sube el volumen a tu 2027." perilla (Edu Star personal). Gancho: motivacion/planeacion.
 Resultados: (pendiente de metricas). Regla: semana 12 no repetir; probar efecto nuevo (ej. reel/guion, mapa de Ecuador, video de pantalla, mascota de Lexa, fichas/cartas, regla/metro, sobre abierto con carta).
 Generador: cometa/generador/build11.py (reutiliza build.py).
+
+LaRëd semana 1 (captar negocios, 28 dic): 7 piezas, marca LaRëd (negro + lima + blanco). Efectos: logo gigante con ojos lima, tipografia gigante sobre fondo lima plano, cupon con perforaciones, entrada con QR decorativo, red de nodos, numeros outline lima, signo de pregunta outline.
+1 Lun "Tu negocio entra a la red." (A: fondo negro) 2 Mar "GRATIS para empezar." (B: fondo lima) 3 Mie story cupon 4 Jue entrada QR 5 Vie "Invita. Gana." red de nodos 6 Sab story "Tres pasos. Cero costo." 7 Dom "¿Organizas eventos?".
+Resultados: (pendiente de metricas). Regla: semana 2 (turistas y vecinos) no repetir; foto real de Cayambe protagonista.
+Generador: cometa/generador/build_lared.py (assets lared-logo.png y lared-e.png en cometa/assets).

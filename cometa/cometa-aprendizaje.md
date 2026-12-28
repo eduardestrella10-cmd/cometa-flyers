@@ -74,3 +74,9 @@
 - Aplicado: un solo CTA por pieza, sin verde, logo sin fondo, solo datos confirmados (cita el articulo). Sin testimonios ni cifras nuevas; esta semana NO se menciona 7 dias / 5 cupos hasta que Edu confirme vigencia. Dos textos por pieza (Edu Star personal / Star Studio agencia). Tema de temporada: fin de ano y 2027 (datos de calendario: jue 31 dic, vie 1 ene).
 - Foto nueva: no hay fotos nuevas en assets; se uso solo edu-cut.
 - Pendiente de Edu: metricas; testimonios reales; confirmar palabra clave del bot de WhatsApp (mie y jue usan "Escribeme"); si los 5 cupos / 7 dias siguen vigentes (no se usaron esta semana); tendencias de la semana (esta corrida no busco en web); foto nueva en alta resolucion; rotacion Hotmart (REGALO/guias) sin datos de producto esta semana.
+
+## Cambio de rumbo (28 dic 2026): Cometa pasa a LaRëd
+- Edu pidio dejar de crear flyers de Star Studio y hacer los 7 flyers semanales para LaRëd (app de eventos, cupones y turismo de Cayambe). Semana 1 = captar negocios; desde la semana 2 = turistas y vecinos.
+- Marca LaRëd: negro + verde lima #C5FB07 + blanco, Poppins, logo oficial (wordmark y la e con dos puntos lima, sin punto final), transparente. Contacto de estas piezas: WhatsApp +593 95 907 8480. No usar logo, azul/naranja ni contacto de Star Studio.
+- Hipotesis LaRëd semana 1: fondo negro con logo protagonista (lun) vs fondo lima plano con tipografia gigante (mar). Medir mensajes al WhatsApp.
+- Pendiente de Edu: confirmar que funciones (cupones, entradas QR, invita y gana, panel organizador) estan activas; pagina de Facebook; fotos de Cayambe; metricas.
