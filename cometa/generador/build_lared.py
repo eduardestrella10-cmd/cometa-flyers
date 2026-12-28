@@ -27,7 +27,7 @@ h1{{font-weight:800;line-height:.95;letter-spacing:-4px}}
 .grid{{position:absolute;inset:0;z-index:1;background-image:radial-gradient(rgba(255,255,255,.10) 2px,transparent 2.5px);background-size:54px 54px}}
 """
 def band(bottom=0):
-    return f'<div class="band" style="bottom:{bottom}px"><img src="lared-logo.png"><div class="ct"><div class="sm">WhatsApp</div><div class="wa">+593 95 907 8480</div></div></div>'
+    return f'<div class="band" style="bottom:{bottom}px"><div style="display:flex;align-items:center;gap:26px"><img src="lared-logo.png"><div style="font-weight:600;font-size:21px;line-height:1.2;letter-spacing:2px;color:rgba(255,255,255,.75);text-transform:uppercase;border-left:3px solid #C5FB07;padding-left:20px">Un producto<br>de <b style="color:#fff">De Paseo</b></div></div><div class="ct"><div class="sm">WhatsApp</div><div class="wa">+593 95 907 8480</div></div></div>'
 def page(inner, kind, bg=None):
     st = f' style="background:{bg}"' if bg else ''
     return f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='c {kind}'{st}>{inner}</div></body></html>"

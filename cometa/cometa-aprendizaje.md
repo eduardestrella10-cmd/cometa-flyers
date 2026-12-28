@@ -82,3 +82,4 @@
 - Pendiente de Edu: confirmar que funciones (cupones, entradas QR, invita y gana, panel organizador) estan activas; pagina de Facebook; fotos de Cayambe; metricas.
 - LaRëd (actualizacion 28 dic): Edu aclaro que LaRëd ya funciona. Semana 1 = solo expectativa/curiosidad (teasers sin revelar funciones ni fecha); desde la semana 2 se lanza un avance por semana. Los flyers de captar negocios quedaron como reserva en semanas/lared-lanzamientos-reserva.
 - Hipotesis LaRëd expectativa: afirmacion misteriosa (lun) vs pregunta (vie). CTA unico: escribir RED al +593 95 907 8480.
+- LaRëd (28 dic, datos de Edu): el nombre siempre es "LaRëd"; es un producto de De Paseo; pagina de Facebook = De Paseo Network (facebook.com/depaseonetwork); WhatsApp de contacto = el de De Paseo (+593 95 907 8480), que contesta los mensajes RED; publicar de lunes a domingo a las 10:00; primera funcion a lanzar = todo lo del canton Cayambe en un solo lugar.
