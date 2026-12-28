@@ -80,3 +80,5 @@
 - Marca LaRëd: negro + verde lima #C5FB07 + blanco, Poppins, logo oficial (wordmark y la e con dos puntos lima, sin punto final), transparente. Contacto de estas piezas: WhatsApp +593 95 907 8480. No usar logo, azul/naranja ni contacto de Star Studio.
 - Hipotesis LaRëd semana 1: fondo negro con logo protagonista (lun) vs fondo lima plano con tipografia gigante (mar). Medir mensajes al WhatsApp.
 - Pendiente de Edu: confirmar que funciones (cupones, entradas QR, invita y gana, panel organizador) estan activas; pagina de Facebook; fotos de Cayambe; metricas.
+- LaRëd (actualizacion 28 dic): Edu aclaro que LaRëd ya funciona. Semana 1 = solo expectativa/curiosidad (teasers sin revelar funciones ni fecha); desde la semana 2 se lanza un avance por semana. Los flyers de captar negocios quedaron como reserva en semanas/lared-lanzamientos-reserva.
+- Hipotesis LaRëd expectativa: afirmacion misteriosa (lun) vs pregunta (vie). CTA unico: escribir RED al +593 95 907 8480.

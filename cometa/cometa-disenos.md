@@ -118,3 +118,6 @@ LaRëd semana 1 (captar negocios, 28 dic): 7 piezas, marca LaRëd (negro + lima 
 1 Lun "Tu negocio entra a la red." (A: fondo negro) 2 Mar "GRATIS para empezar." (B: fondo lima) 3 Mie story cupon 4 Jue entrada QR 5 Vie "Invita. Gana." red de nodos 6 Sab story "Tres pasos. Cero costo." 7 Dom "¿Organizas eventos?".
 Resultados: (pendiente de metricas). Regla: semana 2 (turistas y vecinos) no repetir; foto real de Cayambe protagonista.
 Generador: cometa/generador/build_lared.py (assets lared-logo.png y lared-e.png en cometa/assets).
+
+LaRëd expectativa (28 dic): 7 teasers. Efectos: dos ojos lima con brillo, YA CASI tipografia gigante sobre lima, barra de carga, documento confidencial con barras tachadas y sello, celular apagado con ojos, puerta entreabierta con haz de luz, cuadricula de candados con el numero 1 encendido.
+Generador: cometa/generador/build_lared2.py (usa build_lared.py). Los de build_lared.py (captar negocios/funciones) quedan para los lanzamientos.
